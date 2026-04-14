@@ -19,4 +19,3 @@
 # print(dobrou)
 # somou = executar_pipeline(lista,somar)
 # print(somou)
-
